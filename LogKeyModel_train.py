@@ -10,7 +10,7 @@ import os
 # Device configuration
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-
+#dd
 def generate(name):
     num_sessions = 0
     inputs = []
