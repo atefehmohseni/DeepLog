@@ -15,6 +15,7 @@ rects2 = ax.bar(index + bar_width, LSTM, bar_width, alpha=opacity, color='r', la
 
 ax.set_xlabel('Measure')
 ax.set_ylabel('Scores')
+// smile
 ax.set_title('Scores by different models')
 ax.set_xticks(index + bar_width / 2)
 ax.set_xticklabels(('Precesion', 'Recall', 'F1-score'))
