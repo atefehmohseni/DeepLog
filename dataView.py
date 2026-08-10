@@ -6,6 +6,7 @@ if __name__ == '__main__':
     h1 = set()
     h2 = set()
     h3 = set()
+    # hmm
     with open('data/hdfs_train', 'r') as f:
         for line in f.readlines():
             line = tuple(map(lambda n: n - 1, map(int, line.strip().split())))
