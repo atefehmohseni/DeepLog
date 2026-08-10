@@ -7,7 +7,7 @@ A Pytorch implementation of [DeepLog](https://www.cs.utah.edu/~lifeifei/papers/d
 * python>=3.6
 * pytorch==1.4
 * tensorboard==2.0.2
-
+***
 ## Dataset
 ~~The dataset can be downloaded [HERE](https://www.cs.utah.edu/~mind/papers/deeplog_misc.html).~~ The website can't accessed now, but you can find the HDFS data in this repository.
 
