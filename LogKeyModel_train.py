@@ -7,7 +7,7 @@ from torch.utils.data import TensorDataset, DataLoader
 import argparse
 import os
 
-# Device configuration
+# Device configuration  
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
