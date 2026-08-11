@@ -3,7 +3,7 @@ import torch.nn as nn
 import time
 import argparse
 
-# Device configuration
+# Device configuration   da 
 device = torch.device("cpu")
 
 
